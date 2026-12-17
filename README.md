@@ -1,3 +1,9 @@
 # Excel Data Analysis Portfolio
 
 Excel data analysis portfolio featuring business projects in data validation, reporting, dashboards, and Power Query.
+
+## Projects
+
+| Project | What it demonstrates |
+|---|---|
+| [Retail Sales Register](./01-retail-sales-register/) | Organized 8 sales lines across 7 orders, verified that quantities totaled 17 units, and documented the 5 fields in a data dictionary. |
