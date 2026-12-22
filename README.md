@@ -7,3 +7,4 @@ Excel data analysis portfolio featuring business projects in data validation, re
 | Project | What it demonstrates |
 |---|---|
 | [Retail Sales Register](./01-retail-sales-register/) | Organized 8 sales lines across 7 orders, verified that quantities totaled 17 units, and documented the 5 fields in a data dictionary. |
+| [Order Revenue Calculator](./02-order-revenue-calculator/) | Built an Excel calculator with editable discount and sample tax rates, and verified that changing the discount recalculates the amount due. |
