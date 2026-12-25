@@ -10,3 +10,4 @@ Excel data analysis portfolio featuring business projects in data validation, re
 | [Order Revenue Calculator](./02-order-revenue-calculator/) | Built an Excel calculator with editable discount and sample tax rates, and verified that changing the discount recalculates the amount due. |
 | [Weekly Sales Scorecard](./03-weekly-sales-scorecard/) | Summarized daily sales, distinguished pending reports from confirmed zero sales, and verified that the scorecard updates when a late report arrives. |
 | [Inventory Review Workbook](./04-inventory-review-workbook/) | Identified 3 products below their reorder levels, ranked shortages by size, and filtered by supplier to guide restocking. |
+| [Monthly Expense and Budget Tracker](./05-monthly-expense-budget-tracker/) | Analyzed 32 expenses across four categories, flagged transactions above their review limits, and identified two categories over budget. |
