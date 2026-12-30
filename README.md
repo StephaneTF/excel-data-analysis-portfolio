@@ -12,3 +12,4 @@ Excel data analysis portfolio featuring business projects in data validation, re
 | [Inventory Review Workbook](./04-inventory-review-workbook/) | Identified 3 products below their reorder levels, ranked shortages by size, and filtered by supplier to guide restocking. |
 | [Monthly Expense and Budget Tracker](./05-monthly-expense-budget-tracker/) | Analyzed 32 expenses across four categories, flagged transactions above their review limits, and identified two categories over budget. |
 | [Customer Data Cleanup](./06-customer-data-cleanup/) | Audited a 500-row CRM export, removed 15 exact duplicate copies, and reconciled 460 import-ready records and 25 exceptions. |
+| [Delivery Performance Tracker](./07-delivery-performance-tracker/) | Assessed 750 delivery records, calculated a 63.83% on-time rate across 705 assessable deliveries, and flagged 45 records with missing dates for follow-up. |
