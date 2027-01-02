@@ -14,3 +14,4 @@ Excel data analysis portfolio featuring business projects in data validation, re
 | [Customer Data Cleanup](./06-customer-data-cleanup/) | Audited a 500-row CRM export, removed 15 exact duplicate copies, and reconciled 460 import-ready records and 25 exceptions. |
 | [Delivery Performance Tracker](./07-delivery-performance-tracker/) | Assessed 750 delivery records, calculated a 63.83% on-time rate across 705 assessable deliveries, and flagged 45 records with missing dates for follow-up. |
 | [Regional Sales Report](./08-regional-sales-report/) | Analyzed 1,000 transactions across four regions and three product categories, explained Western’s sales lead, and reconciled the report to $77,000 in source sales. |
+| [Product Catalog Reconciliation](./09-product-catalog-reconciliation/) | Reconciled 1,500 order lines against a product catalog, identifying 120 price differences and 30 missing product IDs. |
